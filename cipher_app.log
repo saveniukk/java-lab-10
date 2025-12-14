@@ -1,0 +1,12 @@
+INFO: User selected language: 1
+INFO: Cipher task started by user.
+INFO: User entered encryption key: 5
+INFO: Encryption successful. Source: src/main/resources/source_cipher.txt, Target: encrypted.dat
+INFO: Decryption successful. Source: encrypted.dat, Target: decrypted.txt
+INFO: Cipher task finished successfully.
+INFO: Користувач обрав мову: 2
+INFO: Завдання шифрування розпочато користувачем.
+INFO: Користувач ввів ключ шифрування: 5
+INFO: Шифрування успішне. Джерело: src/main/resources/source_cipher.txt, Ціль: encrypted.dat
+INFO: Дешифрування успішне. Джерело: encrypted.dat, Ціль: decrypted.txt
+INFO: Завдання шифрування успішно завершено.
